@@ -1,0 +1,722 @@
+[
+  {
+    "global_id": 1,
+    "section": "THƯ",
+    "article_num": 1,
+    "vi_title": "1. Thư gởi hòa thượng Thể An chùa Đại Hưng Thiện",
+    "vi_start_page": 9,
+    "vi_end_page": 17
+  },
+  {
+    "global_id": 2,
+    "section": "THƯ",
+    "article_num": 2,
+    "vi_title": "2. Thư bàn luận cùng bạn hữu về cương yếu của việc giảo chánh kinh điển",
+    "vi_start_page": 17,
+    "vi_end_page": 19
+  },
+  {
+    "global_id": 3,
+    "section": "THƯ",
+    "article_num": 3,
+    "vi_title": "3. Thư gởi đại sư Dung Minh",
+    "vi_start_page": 20,
+    "vi_end_page": 21
+  },
+  {
+    "global_id": 4,
+    "section": "THƯ",
+    "article_num": 4,
+    "vi_title": "4. Thư gởi sư Ngộ Khai",
+    "vi_start_page": 21,
+    "vi_end_page": 24
+  },
+  {
+    "global_id": 5,
+    "section": "THƯ",
+    "article_num": 5,
+    "vi_title": "5. Thư trả lời sư Hải Thự",
+    "vi_start_page": 24,
+    "vi_end_page": 27
+  },
+  {
+    "global_id": 6,
+    "section": "THƯ",
+    "article_num": 6,
+    "vi_title": "6. Thư gởi sư Căn Kỳ chùa Tứ Minh Quán Tông",
+    "vi_start_page": 27,
+    "vi_end_page": 30
+  },
+  {
+    "global_id": 7,
+    "section": "THƯ",
+    "article_num": 7,
+    "vi_title": "7. Thư gởi tòa báo Phật Học (lược trích)",
+    "vi_start_page": 30,
+    "vi_end_page": 40
+  },
+  {
+    "global_id": 8,
+    "section": "THƯ",
+    "article_num": 8,
+    "vi_title": "8. Thư trả lời cư sĩ Bộc Đại Phàm",
+    "vi_start_page": 40,
+    "vi_end_page": 47
+  },
+  {
+    "global_id": 9,
+    "section": "THƯ",
+    "article_num": 9,
+    "vi_title": "9. Thư trả lời cư sĩ Tạ Dung Thoát ở Thái Thuận (thư thứ nhất)",
+    "vi_start_page": 48,
+    "vi_end_page": 49
+  },
+  {
+    "global_id": 10,
+    "section": "THƯ",
+    "article_num": 10,
+    "vi_title": "10. Thư trả lời cư sĩ Tạ Dung Thoát ở Thái Thuận (thư thứ hai)",
+    "vi_start_page": 50,
+    "vi_end_page": 52
+  },
+  {
+    "global_id": 11,
+    "section": "THƯ",
+    "article_num": 11,
+    "vi_title": "11. Thư trả lời cư sĩ Đặng Bá Thành (thư thứ nhất)",
+    "vi_start_page": 52,
+    "vi_end_page": 58
+  },
+  {
+    "global_id": 12,
+    "section": "THƯ",
+    "article_num": 12,
+    "vi_title": "12. Thư trả lời cư sĩ Đặng Bá Thành (thư thứ hai)",
+    "vi_start_page": 58,
+    "vi_end_page": 63
+  },
+  {
+    "global_id": 13,
+    "section": "THƯ",
+    "article_num": 13,
+    "vi_title": "13. Thư trả lời cư sĩ Đặng Tân An",
+    "vi_start_page": 63,
+    "vi_end_page": 66
+  },
+  {
+    "global_id": 14,
+    "section": "THƯ",
+    "article_num": 14,
+    "vi_title": "14. Thư gởi cư sĩ Lưu Đình Thành ở Phước Kiến",
+    "vi_start_page": 66,
+    "vi_end_page": 67
+  },
+  {
+    "global_id": 15,
+    "section": "THƯ",
+    "article_num": 15,
+    "vi_title": "15. Thư trả lời cư sĩ Cao Thiệu Lân (thư thứ nhất)",
+    "vi_start_page": 67,
+    "vi_end_page": 71
+  },
+  {
+    "global_id": 16,
+    "section": "THƯ",
+    "article_num": 16,
+    "vi_title": "16. Thư trả lời cư sĩ Cao Thiệu Lân (thư thứ hai)",
+    "vi_start_page": 71,
+    "vi_end_page": 76
+  },
+  {
+    "global_id": 17,
+    "section": "THƯ",
+    "article_num": 17,
+    "vi_title": "17. Thư trả lời cư sĩ Cao Thiệu Lân (thư thứ ba)",
+    "vi_start_page": 76,
+    "vi_end_page": 82
+  },
+  {
+    "global_id": 18,
+    "section": "THƯ",
+    "article_num": 18,
+    "vi_title": "18. Thư trả lời cư sĩ Cao Thiệu Lân (thư thứ tư)",
+    "vi_start_page": 82,
+    "vi_end_page": 89
+  },
+  {
+    "global_id": 19,
+    "section": "THƯ",
+    "article_num": 19,
+    "vi_title": "19. Thư gởi cư sĩ Trần Tích Châu",
+    "vi_start_page": 89,
+    "vi_end_page": 100
+  },
+  {
+    "global_id": 20,
+    "section": "THƯ",
+    "article_num": 20,
+    "vi_title": "20. Thư gởi cư sĩ Tâm Nguyện (viết thay cho bạn)",
+    "vi_start_page": 100,
+    "vi_end_page": 102
+  },
+  {
+    "global_id": 21,
+    "section": "THƯ",
+    "article_num": 21,
+    "vi_title": "21. Thư gởi cư sĩ Vệ Cẩm Châu",
+    "vi_start_page": 102,
+    "vi_end_page": 110
+  },
+  {
+    "global_id": 22,
+    "section": "THƯ",
+    "article_num": 22,
+    "vi_title": "22. Thư trả lời cư sĩ Lâm Giới Sanh ở Thái Thuận (thư thứ nhất)",
+    "vi_start_page": 110,
+    "vi_end_page": 114
+  },
+  {
+    "global_id": 23,
+    "section": "THƯ",
+    "article_num": 23,
+    "vi_title": "23. Thư trả lời cư sĩ Lâm Giới Sanh ở Thái Thuận (thư thứ hai)",
+    "vi_start_page": 114,
+    "vi_end_page": 119
+  },
+  {
+    "global_id": 24,
+    "section": "THƯ",
+    "article_num": 24,
+    "vi_title": "24. Thư gởi cư sĩ Lâm Chi Phần ở Thái Thuận (thư thứ nhất)",
+    "vi_start_page": 119,
+    "vi_end_page": 122
+  },
+  {
+    "global_id": 25,
+    "section": "THƯ",
+    "article_num": 25,
+    "vi_title": "25. Thư gởi cư sĩ Lâm Chi Phần ở Thái Thuận (thư thứ hai)",
+    "vi_start_page": 122,
+    "vi_end_page": 134
+  },
+  {
+    "global_id": 26,
+    "section": "THƯ",
+    "article_num": 26,
+    "vi_title": "26. Thư trả lời anh em cư sĩ X… ở Vĩnh Gia",
+    "vi_start_page": 134,
+    "vi_end_page": 141
+  },
+  {
+    "global_id": 27,
+    "section": "THƯ",
+    "article_num": 27,
+    "vi_title": "27. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ nhất)",
+    "vi_start_page": 141,
+    "vi_end_page": 144
+  },
+  {
+    "global_id": 28,
+    "section": "THƯ",
+    "article_num": 28,
+    "vi_title": "28. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ hai)",
+    "vi_start_page": 144,
+    "vi_end_page": 147
+  },
+  {
+    "global_id": 29,
+    "section": "THƯ",
+    "article_num": 29,
+    "vi_title": "29. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ ba)",
+    "vi_start_page": 147,
+    "vi_end_page": 153
+  },
+  {
+    "global_id": 30,
+    "section": "THƯ",
+    "article_num": 30,
+    "vi_title": "30. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ tư)",
+    "vi_start_page": 153,
+    "vi_end_page": 161
+  },
+  {
+    "global_id": 31,
+    "section": "THƯ",
+    "article_num": 31,
+    "vi_title": "31. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ năm)",
+    "vi_start_page": 161,
+    "vi_end_page": 185
+  },
+  {
+    "global_id": 32,
+    "section": "THƯ",
+    "article_num": 32,
+    "vi_title": "32. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ sáu)",
+    "vi_start_page": 186,
+    "vi_end_page": 190
+  },
+  {
+    "global_id": 33,
+    "section": "THƯ",
+    "article_num": 33,
+    "vi_title": "33. Thư gởi nữ sĩ Từ Phước Hiền",
+    "vi_start_page": 191,
+    "vi_end_page": 202
+  },
+  {
+    "global_id": 34,
+    "section": "THƯ",
+    "article_num": 34,
+    "vi_title": "34. Thư gởi sư Khang Trạch",
+    "vi_start_page": 202,
+    "vi_end_page": 205
+  },
+  {
+    "global_id": 35,
+    "section": "THƯ",
+    "article_num": 35,
+    "vi_title": "35. Thư gởi pháp sư Đế Nhàn",
+    "vi_start_page": 205,
+    "vi_end_page": 207
+  },
+  {
+    "global_id": 36,
+    "section": "THƯ",
+    "article_num": 36,
+    "vi_title": "36. Thư gởi sư Ngọc Trụ",
+    "vi_start_page": 207,
+    "vi_end_page": 209
+  },
+  {
+    "global_id": 37,
+    "section": "THƯ",
+    "article_num": 37,
+    "vi_title": "37. Thư gởi cư sĩ Hứa Khoát Nhiên ở Quảng Đông (viết thay cho thầy Khang Trạch)",
+    "vi_start_page": 209,
+    "vi_end_page": 216
+  },
+  {
+    "global_id": 38,
+    "section": "THƯ",
+    "article_num": 38,
+    "vi_title": "38. Thư trả lời cư sĩ Đinh Phước Bảo luận về chuyện tý hương",
+    "vi_start_page": 216,
+    "vi_end_page": 218
+  },
+  {
+    "global_id": 39,
+    "section": "THƯ",
+    "article_num": 39,
+    "vi_title": "39. Thư gởi hiếu liêm Tiêu Vĩnh Hoa ở Quảng Đông (viết thay cho thầy Khang Trạch)",
+    "vi_start_page": 218,
+    "vi_end_page": 221
+  },
+  {
+    "global_id": 40,
+    "section": "THƯ",
+    "article_num": 40,
+    "vi_title": "40. Thư gởi cư sĩ X… (viết thay sư Liễu Dư)",
+    "vi_start_page": 221,
+    "vi_end_page": 222
+  },
+  {
+    "global_id": 41,
+    "section": "THƯ",
+    "article_num": 41,
+    "vi_title": "41. Thư gởi phu nhân X… ở Hải Diêm (viết thay thầy Ngộ Khai)",
+    "vi_start_page": 223,
+    "vi_end_page": 224
+  },
+  {
+    "global_id": 42,
+    "section": "THƯ",
+    "article_num": 42,
+    "vi_title": "42. Thư gởi Cố mẫu Từ phu nhân ở Hải Diêm (viết thay thầy Ngộ Khai)",
+    "vi_start_page": 224,
+    "vi_end_page": 226
+  },
+  {
+    "global_id": 43,
+    "section": "THƯ",
+    "article_num": 43,
+    "vi_title": "43. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ nhất)",
+    "vi_start_page": 226,
+    "vi_end_page": 229
+  },
+  {
+    "global_id": 44,
+    "section": "THƯ",
+    "article_num": 44,
+    "vi_title": "44. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ hai)",
+    "vi_start_page": 229,
+    "vi_end_page": 232
+  },
+  {
+    "global_id": 45,
+    "section": "THƯ",
+    "article_num": 45,
+    "vi_title": "45. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ ba)",
+    "vi_start_page": 232,
+    "vi_end_page": 232
+  },
+  {
+    "global_id": 46,
+    "section": "THƯ",
+    "article_num": 46,
+    "vi_title": "46. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ tư)",
+    "vi_start_page": 232,
+    "vi_end_page": 236
+  },
+  {
+    "global_id": 47,
+    "section": "THƯ",
+    "article_num": 47,
+    "vi_title": "47. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ năm)",
+    "vi_start_page": 236,
+    "vi_end_page": 238
+  },
+  {
+    "global_id": 48,
+    "section": "THƯ",
+    "article_num": 48,
+    "vi_title": "48. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ sáu)",
+    "vi_start_page": 238,
+    "vi_end_page": 240
+  },
+  {
+    "global_id": 49,
+    "section": "THƯ",
+    "article_num": 49,
+    "vi_title": "49. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ bảy)",
+    "vi_start_page": 240,
+    "vi_end_page": 242
+  },
+  {
+    "global_id": 50,
+    "section": "THƯ",
+    "article_num": 50,
+    "vi_title": "50. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ tám)",
+    "vi_start_page": 242,
+    "vi_end_page": 244
+  },
+  {
+    "global_id": 51,
+    "section": "THƯ",
+    "article_num": 51,
+    "vi_title": "51. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ chín)",
+    "vi_start_page": 244,
+    "vi_end_page": 245
+  },
+  {
+    "global_id": 52,
+    "section": "THƯ",
+    "article_num": 52,
+    "vi_title": "52. Thư trả lời cư sĩ Chu Quần Tranh ở Vĩnh Gia",
+    "vi_start_page": 245,
+    "vi_end_page": 248
+  },
+  {
+    "global_id": 53,
+    "section": "THƯ",
+    "article_num": 53,
+    "vi_title": "53. Thư trả lời sư Hoằng Nhất",
+    "vi_start_page": 248,
+    "vi_end_page": 249
+  },
+  {
+    "global_id": 54,
+    "section": "THƯ",
+    "article_num": 54,
+    "vi_title": "54. Thư trả lời cư sĩ Vưu Tích Âm ở Vô Tích",
+    "vi_start_page": 249,
+    "vi_end_page": 252
+  },
+  {
+    "global_id": 55,
+    "section": "THƯ",
+    "article_num": 55,
+    "vi_title": "55. Thư dự định trả lời vị cư sĩ X…",
+    "vi_start_page": 252,
+    "vi_end_page": 256
+  },
+  {
+    "global_id": 56,
+    "section": "THƯ",
+    "article_num": 56,
+    "vi_title": "56. Thư gởi cư sĩ Cao Hạc Niên",
+    "vi_start_page": 256,
+    "vi_end_page": 262
+  },
+  {
+    "global_id": 57,
+    "section": "THƯ",
+    "article_num": 57,
+    "vi_title": "57. Thư hỏi thăm bệnh pháp sư Đế Nhàn",
+    "vi_start_page": 262,
+    "vi_end_page": 265
+  },
+  {
+    "global_id": 58,
+    "section": "THƯ",
+    "article_num": 58,
+    "vi_title": "58. Thư trả lời thầy Hoằng Nhất (thư thứ nhất)",
+    "vi_start_page": 265,
+    "vi_end_page": 270
+  },
+  {
+    "global_id": 59,
+    "section": "THƯ",
+    "article_num": 59,
+    "vi_title": "59. Thư trả lời thầy Hoằng Nhất (thư thứ hai)",
+    "vi_start_page": 270,
+    "vi_end_page": 272
+  },
+  {
+    "global_id": 60,
+    "section": "THƯ",
+    "article_num": 60,
+    "vi_title": "60. Thư trả lời cư sĩ Uông Mộng Tùng",
+    "vi_start_page": 272,
+    "vi_end_page": 276
+  },
+  {
+    "global_id": 61,
+    "section": "THƯ",
+    "article_num": 61,
+    "vi_title": "61. Thư trả lời cư sĩ Trần Huệ Siêu",
+    "vi_start_page": 276,
+    "vi_end_page": 278
+  },
+  {
+    "global_id": 62,
+    "section": "THƯ",
+    "article_num": 62,
+    "vi_title": "62. Thư trả lời ông Ly Ẩn Tẩu",
+    "vi_start_page": 278,
+    "vi_end_page": 289
+  },
+  {
+    "global_id": 63,
+    "section": "THƯ",
+    "article_num": 63,
+    "vi_title": "63. Thư trả lời cư sĩ Vưu Hoằng Như",
+    "vi_start_page": 289,
+    "vi_end_page": 291
+  },
+  {
+    "global_id": 64,
+    "section": "THƯ",
+    "article_num": 64,
+    "vi_title": "64. Thư trả lời cư sĩ Thích Trí Châu (thư thứ nhất)",
+    "vi_start_page": 291,
+    "vi_end_page": 293
+  },
+  {
+    "global_id": 65,
+    "section": "THƯ",
+    "article_num": 65,
+    "vi_title": "65. Thư trả lời cư sĩ Thích Trí Châu (thư thứ hai)",
+    "vi_start_page": 293,
+    "vi_end_page": 296
+  },
+  {
+    "global_id": 66,
+    "section": "THƯ",
+    "article_num": 66,
+    "vi_title": "66. Thư trả lời cư sĩ Thích Trí Châu (thư thứ ba)",
+    "vi_start_page": 296,
+    "vi_end_page": 298
+  },
+  {
+    "global_id": 67,
+    "section": "THƯ",
+    "article_num": 67,
+    "vi_title": "67. Thư trả lời cư sĩ Phạm Cổ Nông (thư thứ nhất)",
+    "vi_start_page": 298,
+    "vi_end_page": 299
+  },
+  {
+    "global_id": 68,
+    "section": "THƯ",
+    "article_num": 68,
+    "vi_title": "68. Thư trả lời cư sĩ Phạm Cổ Nông (thư thứ hai)",
+    "vi_start_page": 300,
+    "vi_end_page": 304
+  },
+  {
+    "global_id": 69,
+    "section": "THƯ",
+    "article_num": 69,
+    "vi_title": "69. Thư trả lời cư sĩ Ngô Hy Chân (thư thứ nhất)",
+    "vi_start_page": 304,
+    "vi_end_page": 305
+  },
+  {
+    "global_id": 70,
+    "section": "THƯ",
+    "article_num": 70,
+    "vi_title": "70. Thư trả lời cư sĩ Ngô Hy Chân (thư thứ hai)",
+    "vi_start_page": 305,
+    "vi_end_page": 307
+  },
+  {
+    "global_id": 71,
+    "section": "THƯ",
+    "article_num": 71,
+    "vi_title": "71. Thư trả lời cư sĩ Ngô Hy Chân (thư thứ ba)",
+    "vi_start_page": 308,
+    "vi_end_page": 309
+  },
+  {
+    "global_id": 72,
+    "section": "THƯ",
+    "article_num": 72,
+    "vi_title": "72. Thư trả lời cư sĩ Lục Giá Hiên",
+    "vi_start_page": 309,
+    "vi_end_page": 312
+  },
+  {
+    "global_id": 73,
+    "section": "THƯ",
+    "article_num": 73,
+    "vi_title": "73. Thư trả lời cư sĩ Lưu Trí Không",
+    "vi_start_page": 312,
+    "vi_end_page": 313
+  },
+  {
+    "global_id": 74,
+    "section": "THƯ",
+    "article_num": 74,
+    "vi_title": "74. Thư trả lời cư sĩ Chu Trí Mậu",
+    "vi_start_page": 313,
+    "vi_end_page": 320
+  },
+  {
+    "global_id": 75,
+    "section": "THƯ",
+    "article_num": 75,
+    "vi_title": "75. Thư trả lời cư sĩ X…",
+    "vi_start_page": 321,
+    "vi_end_page": 322
+  },
+  {
+    "global_id": 76,
+    "section": "THƯ",
+    "article_num": 76,
+    "vi_title": "76. Thư trả lời cư sĩ Hoàng Trí Hải",
+    "vi_start_page": 322,
+    "vi_end_page": 328
+  },
+  {
+    "global_id": 77,
+    "section": "THƯ",
+    "article_num": 77,
+    "vi_title": "77. Thư trả lời cư sĩ Phan Đối Phù",
+    "vi_start_page": 328,
+    "vi_end_page": 330
+  },
+  {
+    "global_id": 78,
+    "section": "THƯ",
+    "article_num": 78,
+    "vi_title": "78. Thư gởi cư sĩ Nhiếp Vân Đài",
+    "vi_start_page": 331,
+    "vi_end_page": 332
+  },
+  {
+    "global_id": 79,
+    "section": "THƯ",
+    "article_num": 79,
+    "vi_title": "79. Thư trả lời cư sĩ Kiều Trí Như",
+    "vi_start_page": 332,
+    "vi_end_page": 333
+  },
+  {
+    "global_id": 80,
+    "section": "THƯ",
+    "article_num": 80,
+    "vi_title": "80. Thư trả lời cư sĩ Giang Dịch Viên",
+    "vi_start_page": 333,
+    "vi_end_page": 334
+  },
+  {
+    "global_id": 81,
+    "section": "THƯ",
+    "article_num": 81,
+    "vi_title": "81. Thư trả lời cư sĩ Đường Đại Viên",
+    "vi_start_page": 335,
+    "vi_end_page": 338
+  },
+  {
+    "global_id": 82,
+    "section": "THƯ",
+    "article_num": 82,
+    "vi_title": "82. Thư trả lời cư sĩ Uông Vũ Mộc",
+    "vi_start_page": 338,
+    "vi_end_page": 341
+  },
+  {
+    "global_id": 83,
+    "section": "THƯ",
+    "article_num": 83,
+    "vi_title": "83. Thư trả lời sư Thịnh Cơ",
+    "vi_start_page": 341,
+    "vi_end_page": 345
+  },
+  {
+    "global_id": 84,
+    "section": "THƯ",
+    "article_num": 84,
+    "vi_title": "84. Thư trả lời cư sĩ Phương Viễn Phàm",
+    "vi_start_page": 345,
+    "vi_end_page": 347
+  },
+  {
+    "global_id": 85,
+    "section": "THƯ",
+    "article_num": 85,
+    "vi_title": "85. Thư trả lời cư sĩ Huệ Lãng",
+    "vi_start_page": 347,
+    "vi_end_page": 351
+  },
+  {
+    "global_id": 86,
+    "section": "THƯ",
+    "article_num": 86,
+    "vi_title": "86. Thư trả lời Bàng Khế Trinh",
+    "vi_start_page": 352,
+    "vi_end_page": 353
+  },
+  {
+    "global_id": 87,
+    "section": "THƯ",
+    "article_num": 87,
+    "vi_title": "87. Thư trả lời cư sĩ Viên Văn Thuần",
+    "vi_start_page": 353,
+    "vi_end_page": 357
+  },
+  {
+    "global_id": 88,
+    "section": "THƯ",
+    "article_num": 88,
+    "vi_title": "88. Thư trả lời cư sĩ Viên Phước Cầu",
+    "vi_start_page": 357,
+    "vi_end_page": 364
+  },
+  {
+    "global_id": 89,
+    "section": "THƯ",
+    "article_num": 89,
+    "vi_title": "89. Thư gởi Chu Pháp Lợi đồng tử",
+    "vi_start_page": 364,
+    "vi_end_page": 365
+  },
+  {
+    "global_id": 90,
+    "section": "THƯ",
+    "article_num": 90,
+    "vi_title": "90. Thư gởi Mã Khế Tây",
+    "vi_start_page": 365,
+    "vi_end_page": 366
+  }
+]
