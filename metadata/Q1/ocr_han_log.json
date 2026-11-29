@@ -1,0 +1,779 @@
+{
+  "2": {
+    "page": 2,
+    "model": "gemini-3.6-flash",
+    "char_count": 243,
+    "period_count": 50,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "11": {
+    "page": 11,
+    "model": "gemini-3.6-flash",
+    "char_count": 396,
+    "period_count": 64,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "12": {
+    "page": 12,
+    "model": "gemini-3.6-flash",
+    "char_count": 445,
+    "period_count": 70,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "13": {
+    "page": 13,
+    "model": "gemini-3.6-flash",
+    "char_count": 452,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "14": {
+    "page": 14,
+    "model": "gemini-3.6-flash",
+    "char_count": 438,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "15": {
+    "page": 15,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 60,
+    "timestamp": "2026-11-23 05:48:21"
+  },
+  "16": {
+    "page": 16,
+    "model": "gemini-3.6-flash",
+    "char_count": 460,
+    "period_count": 59,
+    "timestamp": "2026-11-23 05:48:21"
+  },
+  "17": {
+    "page": 17,
+    "model": "gemini-3.6-flash",
+    "char_count": 408,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:47:07"
+  },
+  "18": {
+    "page": 18,
+    "model": "gemini-3.6-flash",
+    "char_count": 423,
+    "period_count": 74,
+    "timestamp": "2026-11-23 05:47:07"
+  },
+  "19": {
+    "page": 19,
+    "model": "gemini-3.6-flash",
+    "char_count": 457,
+    "period_count": 82,
+    "timestamp": "2026-11-23 05:47:07"
+  },
+  "20": {
+    "page": 20,
+    "model": "gemini-3.6-flash",
+    "char_count": 404,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:47:07"
+  },
+  "21": {
+    "page": 21,
+    "model": "gemini-3.6-flash",
+    "char_count": 408,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:47:07"
+  },
+  "22": {
+    "page": 22,
+    "model": "gemini-3.6-flash",
+    "char_count": 422,
+    "period_count": 56,
+    "timestamp": "2026-11-23 05:48:21"
+  },
+  "23": {
+    "page": 23,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 75,
+    "timestamp": "2026-11-23 05:48:21"
+  },
+  "24": {
+    "page": 24,
+    "model": "gemini-3.6-flash",
+    "char_count": 404,
+    "period_count": 55,
+    "timestamp": "2026-11-23 05:48:21"
+  },
+  "25": {
+    "page": 25,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 64,
+    "timestamp": "2026-11-23 05:48:47"
+  },
+  "26": {
+    "page": 26,
+    "model": "gemini-3.6-flash",
+    "char_count": 424,
+    "period_count": 64,
+    "timestamp": "2026-11-23 05:48:47"
+  },
+  "27": {
+    "page": 27,
+    "model": "gemini-3.6-flash",
+    "char_count": 398,
+    "period_count": 64,
+    "timestamp": "2026-11-23 05:48:47"
+  },
+  "28": {
+    "page": 28,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 83,
+    "timestamp": "2026-11-23 05:48:47"
+  },
+  "29": {
+    "page": 29,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:48:47"
+  },
+  "30": {
+    "page": 30,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:49:16"
+  },
+  "31": {
+    "page": 31,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 76,
+    "timestamp": "2026-11-23 05:49:16"
+  },
+  "32": {
+    "page": 32,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 73,
+    "timestamp": "2026-11-23 05:49:16"
+  },
+  "33": {
+    "page": 33,
+    "model": "gemini-3.6-flash",
+    "char_count": 421,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:49:16"
+  },
+  "34": {
+    "page": 34,
+    "model": "gemini-3.6-flash",
+    "char_count": 459,
+    "period_count": 81,
+    "timestamp": "2026-11-23 05:49:16"
+  },
+  "35": {
+    "page": 35,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:49:41"
+  },
+  "36": {
+    "page": 36,
+    "model": "gemini-3.6-flash",
+    "char_count": 469,
+    "period_count": 74,
+    "timestamp": "2026-11-23 05:49:41"
+  },
+  "37": {
+    "page": 37,
+    "model": "gemini-3.6-flash",
+    "char_count": 405,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:49:41"
+  },
+  "38": {
+    "page": 38,
+    "model": "gemini-3.6-flash",
+    "char_count": 425,
+    "period_count": 70,
+    "timestamp": "2026-11-23 05:49:41"
+  },
+  "39": {
+    "page": 39,
+    "model": "gemini-3.6-flash",
+    "char_count": 417,
+    "period_count": 61,
+    "timestamp": "2026-11-23 05:49:41"
+  },
+  "61": {
+    "page": 61,
+    "model": "gemini-3.6-flash",
+    "char_count": 419,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "62": {
+    "page": 62,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 73,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "63": {
+    "page": 63,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 81,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "64": {
+    "page": 64,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 95,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "65": {
+    "page": 65,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 83,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "66": {
+    "page": 66,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 80,
+    "timestamp": "2026-11-23 05:48:22"
+  },
+  "67": {
+    "page": 67,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:48:22"
+  },
+  "68": {
+    "page": 68,
+    "model": "gemini-3.6-flash",
+    "char_count": 408,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:48:22"
+  },
+  "69": {
+    "page": 69,
+    "model": "gemini-3.6-flash",
+    "char_count": 460,
+    "period_count": 84,
+    "timestamp": "2026-11-23 05:48:22"
+  },
+  "70": {
+    "page": 70,
+    "model": "gemini-3.6-flash",
+    "char_count": 556,
+    "period_count": 102,
+    "timestamp": "2026-11-23 05:48:22"
+  },
+  "71": {
+    "page": 71,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 86,
+    "timestamp": "2026-11-23 05:48:48"
+  },
+  "72": {
+    "page": 72,
+    "model": "gemini-3.6-flash",
+    "char_count": 474,
+    "period_count": 96,
+    "timestamp": "2026-11-23 05:48:48"
+  },
+  "73": {
+    "page": 73,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 81,
+    "timestamp": "2026-11-23 05:48:48"
+  },
+  "74": {
+    "page": 74,
+    "model": "gemini-3.6-flash",
+    "char_count": 412,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:48:48"
+  },
+  "75": {
+    "page": 75,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 78,
+    "timestamp": "2026-11-23 05:48:48"
+  },
+  "76": {
+    "page": 76,
+    "model": "gemini-3.6-flash",
+    "char_count": 446,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:49:14"
+  },
+  "77": {
+    "page": 77,
+    "model": "gemini-3.6-flash",
+    "char_count": 481,
+    "period_count": 93,
+    "timestamp": "2026-11-23 05:49:14"
+  },
+  "78": {
+    "page": 78,
+    "model": "gemini-3.6-flash",
+    "char_count": 428,
+    "period_count": 80,
+    "timestamp": "2026-11-23 05:49:14"
+  },
+  "79": {
+    "page": 79,
+    "model": "gemini-3.6-flash",
+    "char_count": 430,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:49:14"
+  },
+  "80": {
+    "page": 80,
+    "model": "gemini-3.6-flash",
+    "char_count": 429,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:49:14"
+  },
+  "81": {
+    "page": 81,
+    "model": "gemini-3.6-flash",
+    "char_count": 453,
+    "period_count": 87,
+    "timestamp": "2026-11-23 05:49:40"
+  },
+  "82": {
+    "page": 82,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 83,
+    "timestamp": "2026-11-23 05:49:40"
+  },
+  "83": {
+    "page": 83,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 85,
+    "timestamp": "2026-11-23 05:49:40"
+  },
+  "84": {
+    "page": 84,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 87,
+    "timestamp": "2026-11-23 05:49:40"
+  },
+  "85": {
+    "page": 85,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 78,
+    "timestamp": "2026-11-23 05:49:40"
+  },
+  "86": {
+    "page": 86,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 78,
+    "timestamp": "2026-11-23 05:50:07"
+  },
+  "87": {
+    "page": 87,
+    "model": "gemini-3.6-flash",
+    "char_count": 396,
+    "period_count": 66,
+    "timestamp": "2026-11-23 05:50:07"
+  },
+  "88": {
+    "page": 88,
+    "model": "gemini-3.6-flash",
+    "char_count": 472,
+    "period_count": 78,
+    "timestamp": "2026-11-23 05:50:07"
+  },
+  "89": {
+    "page": 89,
+    "model": "gemini-3.6-flash",
+    "char_count": 459,
+    "period_count": 76,
+    "timestamp": "2026-11-23 05:50:07"
+  },
+  "90": {
+    "page": 90,
+    "model": "gemini-3.6-flash",
+    "char_count": 406,
+    "period_count": 70,
+    "timestamp": "2026-11-23 05:50:07"
+  },
+  "111": {
+    "page": 111,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 70,
+    "timestamp": "2026-11-23 05:47:55"
+  },
+  "112": {
+    "page": 112,
+    "model": "gemini-3.6-flash",
+    "char_count": 459,
+    "period_count": 75,
+    "timestamp": "2026-11-23 05:47:55"
+  },
+  "113": {
+    "page": 113,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 77,
+    "timestamp": "2026-11-23 05:47:55"
+  },
+  "114": {
+    "page": 114,
+    "model": "gemini-3.6-flash",
+    "char_count": 406,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:47:55"
+  },
+  "115": {
+    "page": 115,
+    "model": "gemini-3.6-flash",
+    "char_count": 458,
+    "period_count": 73,
+    "timestamp": "2026-11-23 05:47:55"
+  },
+  "116": {
+    "page": 116,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:48:29"
+  },
+  "117": {
+    "page": 117,
+    "model": "gemini-3.6-flash",
+    "char_count": 435,
+    "period_count": 83,
+    "timestamp": "2026-11-23 05:48:29"
+  },
+  "118": {
+    "page": 118,
+    "model": "gemini-3.6-flash",
+    "char_count": 496,
+    "period_count": 96,
+    "timestamp": "2026-11-23 05:48:29"
+  },
+  "119": {
+    "page": 119,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:48:29"
+  },
+  "120": {
+    "page": 120,
+    "model": "gemini-3.6-flash",
+    "char_count": 425,
+    "period_count": 71,
+    "timestamp": "2026-11-23 05:48:29"
+  },
+  "121": {
+    "page": 121,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 78,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "122": {
+    "page": 122,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 92,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "123": {
+    "page": 123,
+    "model": "gemini-3.6-flash",
+    "char_count": 457,
+    "period_count": 86,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "124": {
+    "page": 124,
+    "model": "gemini-3.6-flash",
+    "char_count": 443,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "125": {
+    "page": 125,
+    "model": "gemini-3.6-flash",
+    "char_count": 413,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "126": {
+    "page": 126,
+    "model": "gemini-3.6-flash",
+    "char_count": 394,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:49:43"
+  },
+  "127": {
+    "page": 127,
+    "model": "gemini-3.6-flash",
+    "char_count": 411,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:49:43"
+  },
+  "128": {
+    "page": 128,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:49:43"
+  },
+  "129": {
+    "page": 129,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 70,
+    "timestamp": "2026-11-23 05:49:43"
+  },
+  "130": {
+    "page": 130,
+    "model": "gemini-3.6-flash",
+    "char_count": 411,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:49:43"
+  },
+  "131": {
+    "page": 131,
+    "model": "gemini-3.6-flash",
+    "char_count": 432,
+    "period_count": 56,
+    "timestamp": "2026-11-23 05:50:11"
+  },
+  "132": {
+    "page": 132,
+    "model": "gemini-3.6-flash",
+    "char_count": 410,
+    "period_count": 71,
+    "timestamp": "2026-11-23 05:50:11"
+  },
+  "133": {
+    "page": 133,
+    "model": "gemini-3.6-flash",
+    "char_count": 399,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:50:11"
+  },
+  "134": {
+    "page": 134,
+    "model": "gemini-3.6-flash",
+    "char_count": 407,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:50:11"
+  },
+  "135": {
+    "page": 135,
+    "model": "gemini-3.6-flash",
+    "char_count": 426,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:50:11"
+  },
+  "161": {
+    "page": 161,
+    "model": "gemini-3.6-flash",
+    "char_count": 415,
+    "period_count": 63,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "162": {
+    "page": 162,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "163": {
+    "page": 163,
+    "model": "gemini-3.6-flash",
+    "char_count": 397,
+    "period_count": 63,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "164": {
+    "page": 164,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 76,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "165": {
+    "page": 165,
+    "model": "gemini-3.6-flash",
+    "char_count": 397,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:47:54"
+  },
+  "166": {
+    "page": 166,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 76,
+    "timestamp": "2026-11-23 05:48:20"
+  },
+  "167": {
+    "page": 167,
+    "model": "gemini-3.6-flash",
+    "char_count": 456,
+    "period_count": 64,
+    "timestamp": "2026-11-23 05:48:20"
+  },
+  "168": {
+    "page": 168,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:48:20"
+  },
+  "169": {
+    "page": 169,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 62,
+    "timestamp": "2026-11-23 05:48:20"
+  },
+  "170": {
+    "page": 170,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 62,
+    "timestamp": "2026-11-23 05:48:20"
+  },
+  "171": {
+    "page": 171,
+    "model": "gemini-3.6-flash",
+    "char_count": 413,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:48:51"
+  },
+  "172": {
+    "page": 172,
+    "model": "gemini-3.6-flash",
+    "char_count": 423,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:48:51"
+  },
+  "173": {
+    "page": 173,
+    "model": "gemini-3.6-flash",
+    "char_count": 430,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:48:51"
+  },
+  "174": {
+    "page": 174,
+    "model": "gemini-3.6-flash",
+    "char_count": 455,
+    "period_count": 79,
+    "timestamp": "2026-11-23 05:48:51"
+  },
+  "175": {
+    "page": 175,
+    "model": "gemini-3.6-flash",
+    "char_count": 397,
+    "period_count": 71,
+    "timestamp": "2026-11-23 05:48:51"
+  },
+  "176": {
+    "page": 176,
+    "model": "gemini-3.6-flash",
+    "char_count": 409,
+    "period_count": 69,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "177": {
+    "page": 177,
+    "model": "gemini-3.6-flash",
+    "char_count": 403,
+    "period_count": 58,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "178": {
+    "page": 178,
+    "model": "gemini-3.6-flash",
+    "char_count": 454,
+    "period_count": 66,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "179": {
+    "page": 179,
+    "model": "gemini-3.6-flash",
+    "char_count": 415,
+    "period_count": 71,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "180": {
+    "page": 180,
+    "model": "gemini-3.6-flash",
+    "char_count": 424,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:49:17"
+  },
+  "181": {
+    "page": 181,
+    "model": "gemini-3.6-flash",
+    "char_count": 419,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:50:04"
+  },
+  "182": {
+    "page": 182,
+    "model": "gemini-3.6-flash",
+    "char_count": 398,
+    "period_count": 65,
+    "timestamp": "2026-11-23 05:50:04"
+  },
+  "183": {
+    "page": 183,
+    "model": "gemini-3.6-flash",
+    "char_count": 402,
+    "period_count": 67,
+    "timestamp": "2026-11-23 05:50:04"
+  },
+  "184": {
+    "page": 184,
+    "model": "gemini-3.6-flash",
+    "char_count": 416,
+    "period_count": 72,
+    "timestamp": "2026-11-23 05:50:04"
+  },
+  "185": {
+    "page": 185,
+    "model": "gemini-3.6-flash",
+    "char_count": 451,
+    "period_count": 68,
+    "timestamp": "2026-11-23 05:50:04"
+  },
+  "215": {
+    "page": 215,
+    "model": "gemini-3.5-flash-lite",
+    "char_count": 255,
+    "period_count": 16,
+    "timestamp": "2026-11-23 06:03:39"
+  }
+}
