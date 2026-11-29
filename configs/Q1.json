@@ -1,0 +1,42 @@
+{
+  "_comment": "Cấu hình Quyển 1 (Ấn Quang Pháp Sư Văn Sao - Tăng Quảng Chánh Biên - Quyển I). Số trang đều tính từ 1 theo file PDF.",
+  "volume": "Q1",
+  "book_dir_name": "CV09_AQPSVS_Q1",
+  "output_book_name": "An Quang Phap Su Van Sao - Q1",
+  "metadata_dir": "metadata/Q1",
+  "extras_dir": "extras_q1",
+  "zh_pdf_name": "Ấn Quang Pháp Sư Văn Sao - Zh - 1.pdf",
+  "vi_pdf_name": "Ấn Quang Pháp Sư Văn Sao - Vi - 1.pdf",
+  "zh_volume_title": "印光法師文鈔卷第一",
+  "vi_volume_title": "ẤN QUANG PHÁP SƯ VĂN SAO - TĂNG QUẢNG CHÁNH BIÊN - QUYỂN I",
+  "translator": "Như Hòa (Ấn Tạo Kinh Văn, NXB Hồng Đức)",
+  "vi_body_start": 9,
+  "vi_body_end": 366,
+  "vi_toc_start": 367,
+  "vi_toc_end": 371,
+  "vi_intro_pages": "5-8",
+  "vi_misc_pages": "1-4,372",
+  "vi_header_strings": [
+    "ẤN QUANG PHÁP SƯ VĂN SAO",
+    "TĂNG QUẢNG CHÁNH BIÊN - QUYỂN I",
+    "MỤC LỤC"
+  ],
+  "sections": [
+    {
+      "key": "THƯ",
+      "vi_header": "I. THƯ TỪ",
+      "zh_header": "書一",
+      "count": 90
+    }
+  ],
+  "zh_content_start": 17,
+  "zh_content_end": 214,
+  "zh_misc_pages": "1,3-10,216",
+  "zh_intro_pages": "2,11-16,215",
+  "zh_blank_pages": "",
+  "zh_short_pages": "2,16,214,215",
+  "zh_n_cols": 13,
+  "vi_text_min_bytes": 400000,
+  "vi_y_max": 640,
+  "zh_intro_n_cols": 13
+}
